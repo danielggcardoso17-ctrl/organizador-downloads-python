@@ -2,7 +2,7 @@ from pathlib import Path
 
 TESTE = False
 
-pasta = Path.home() / "Downloads" 
+pasta = Path.home() / "Downloads"
 
 tipos = {
      "Imagens": [".jpeg", ".png"],
@@ -22,6 +22,12 @@ for arquivo in pasta.iterdir():
             else:
                 destino = pasta / nome
                 destino.mkdir(exist_ok=True)
-                arquivo.rename(destino / arquivo.name)
-                print(f"{arquivo.name} -> {nome}/")
+                destino_final = destino / arquivo.name
+                contador = 1
+                while destino_final.exists():
+                    nome_novo = f"{arquivo.stem} ({contador}){arquivo.suffix}"
+                    destino_final = destino / nome_novo
+                    contador+=1
+                arquivo.rename(destino_final)
+                print(f"{arquivo.name} -> {nome}/{destino_final.name}")
             break
