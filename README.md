@@ -17,6 +17,10 @@ As extensões de cada categoria ficam num dicionário no começo do código, ent
 
 Antes de mover qualquer arquivo de verdade, dá pra rodar em modo teste (`TESTE = True`): o programa só mostra para onde cada arquivo iria, sem mover nada. Foi assim que ele foi testado primeiro, numa pasta de teste separada, antes de organizar a pasta Downloads de verdade.
 
+## Arquivos com o mesmo nome
+
+Se já existir um arquivo com o mesmo nome na pasta de destino, o programa não sobrescreve o arquivo antigo. Ele renomeia o novo colocando um número no final, por exemplo `foto (1).png`, `foto (2).png`, e assim por diante.
+
 ## Como rodar
 
 ```bash
