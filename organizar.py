@@ -9,6 +9,8 @@ tipos = {
      "Documentos": [".md", ".pdf", ".txt"],
      "Compactados": [".zip"],
      "Audio": [".mp3", ".wav"],
+     "Vídeos": [".mp4", ".mkv", ".mov"],
+     "Planilhas": [".xlsx", ".xls", ".csv", ".ods"]
 }
 
 for arquivo in pasta.iterdir():
