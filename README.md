@@ -14,6 +14,7 @@ O programa percorre a pasta Downloads e move cada arquivo para uma subpasta da s
 - **Planilhas** (`.xslx`, `.xsl`, `.csv`, `.ods`)
 
 As extensões de cada categoria ficam num dicionário no começo do código, então é fácil adicionar tipos novos.
+Após terminar, o programa mostra quantos arquivos foram pra cada categoria e o total.
 
 ## Modo teste
 

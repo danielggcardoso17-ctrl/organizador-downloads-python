@@ -13,6 +13,8 @@ tipos = {
      "Planilhas": [".xlsx", ".xls", ".csv", ".ods"]
 }
 
+resumo = {}
+
 for arquivo in pasta.iterdir():
     if not arquivo.is_file():
         continue
@@ -32,4 +34,10 @@ for arquivo in pasta.iterdir():
                     contador+=1
                 arquivo.rename(destino_final)
                 print(f"{arquivo.name} -> {nome}/{destino_final.name}")
+            resumo[nome] = resumo.get(nome, 0) + 1
             break
+
+print("\nResumo da organização:")
+for nome, quantidade in resumo.items():
+    print(f"{nome}: {quantidade} arquivo(s) movido(s)")
+print(sum(resumo.values()), "arquivo(s) movido(s) no total.")
