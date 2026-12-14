@@ -10,6 +10,8 @@ O programa percorre a pasta Downloads e move cada arquivo para uma subpasta da s
 - **Documentos**
 - **Compactados**
 - **Audio** (`.mp3`, `.wav`)
+- **Vídeos** (`.mp4`, `.mkv`, `.mov`)
+- **Planilhas** (`.xslx`, `.xsl`, `.csv`, `.ods`)
 
 As extensões de cada categoria ficam num dicionário no começo do código, então é fácil adicionar tipos novos.
 
